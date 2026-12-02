@@ -1,0 +1,1312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#570019">
+  <meta name="description" content="Wedding invitation of Vinay and Ranjita. Join us on 19 and 20 December 2026 in Hirekerur, Karnataka.">
+
+  <title>Vinay &amp; Ranjita | Wedding Invitation</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Main JavaScript -->
+  <script src="script.js" defer></script>
+
+  <style>
+    /* =====================================
+       GLOBAL AND WELCOME SCREEN
+    ====================================== */
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .welcome-screen {
+      display: flex;
+      min-height: 100vh;
+      min-height: 100svh;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 10000;
+      box-sizing: border-box;
+      padding: 35px 20px;
+      text-align: center;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at top, rgba(255,255,255,.96), transparent 65%),
+        linear-gradient(135deg, #fff8f0, #f8e8e8, #fffaf0);
+    }
+
+    .welcome-screen::before,
+    .welcome-screen::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(189,147,77,.35);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .welcome-screen::before {
+      top: -110px;
+      left: -110px;
+    }
+
+    .welcome-screen::after {
+      bottom: -110px;
+      right: -110px;
+    }
+
+    .welcome-frame {
+      width: 100%;
+      max-width: 760px;
+      margin: auto;
+      padding: 45px 25px;
+      text-align: center;
+      box-sizing: border-box;
+      position: relative;
+      z-index: 1;
+      border: 1px solid rgba(189,147,77,.5);
+      outline: 1px solid rgba(189,147,77,.25);
+      outline-offset: 8px;
+      background: rgba(255,255,255,.62);
+      box-shadow: 0 20px 60px rgba(80,25,35,.08);
+    }
+
+    .welcome-eyebrow {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(19px, 3vw, 27px);
+      letter-spacing: 3px;
+      color: #a77b35;
+      margin: 0 0 25px;
+    }
+
+    .welcome-names {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(58px, 10vw, 105px);
+      font-weight: 400;
+      line-height: 1.25;
+      color: #800f2f;
+      margin: 15px 0 20px;
+    }
+
+    .welcome-names span {
+      color: #c49a52;
+    }
+
+    .welcome-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      color: #bd934d;
+      margin: 20px auto;
+    }
+
+    .welcome-divider span {
+      width: 65px;
+      height: 1px;
+      background: #bd934d;
+    }
+
+    .welcome-divider i,
+    .welcome-divider svg {
+      width: 25px;
+      height: 25px;
+    }
+
+    .welcome-title {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(22px, 4vw, 34px);
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: #67402f;
+      margin: 20px 0 30px;
+    }
+
+    .welcome-date {
+      display: inline-block;
+      padding: 13px 25px;
+      border-top: 1px solid #c49a52;
+      border-bottom: 1px solid #c49a52;
+      color: #800f2f;
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(18px, 3vw, 25px);
+      letter-spacing: 2px;
+      margin: 12px 0;
+    }
+
+    .welcome-location {
+      color: #735c4b;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 20px;
+      letter-spacing: 1px;
+      margin: 20px 0 30px;
+    }
+
+    .welcome-location i,
+    .welcome-location svg {
+      width: 18px;
+      height: 18px;
+      vertical-align: middle;
+    }
+
+    .welcome-open-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 15px 34px;
+      border: 1px solid #d6ad60;
+      border-radius: 50px;
+      background: #800f2f;
+      color: #fff8e9;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 19px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: all .3s ease;
+    }
+
+    .welcome-open-button:hover {
+      background: #a51d43;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 22px rgba(128,15,47,.2);
+    }
+
+    .welcome-open-button:disabled {
+      opacity: .7;
+      cursor: wait;
+    }
+
+    .welcome-open-button i,
+    .welcome-open-button svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .welcome-screen.is-hidden,
+    .welcome-screen.closed {
+      display: none !important;
+    }
+
+    /* =====================================
+       INVITATION PAGE VISIBILITY
+    ====================================== */
+
+    .invitation-page {
+      display: none !important;
+      width: 100%;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .invitation-page.is-visible {
+      display: block !important;
+      animation: invitationAppear 1s ease both;
+    }
+
+    @keyframes invitationAppear {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* =====================================
+       EVENT IMAGES
+    ====================================== */
+
+    .event-image {
+      height: 230px;
+      overflow: hidden;
+      background: #eaf3ff;
+    }
+
+    .event-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center;
+      transition: transform .6s ease;
+    }
+
+    .event-card:hover .event-image img {
+      transform: scale(1.06);
+    }
+
+    /* =====================================
+       WEDDING MOMENTS GALLERY
+    ====================================== */
+
+    .moments-section {
+      padding: 5.5rem 1.25rem;
+      background: linear-gradient(
+        180deg,
+        #f5f9ff 0%,
+        #e8f2ff 52%,
+        #f8fbff 100%
+      );
+      position: relative;
+    }
+
+    .moments-section .section-heading h2 {
+      color: #12365b;
+    }
+
+    .moments-section .section-heading p {
+      color: #355577;
+    }
+
+    .moments-grid {
+      width: min(1180px, 100%);
+      margin: 2.6rem auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .moment-card {
+      overflow: hidden;
+      border: 2px solid rgba(207,157,67,.48);
+      border-radius: 20px;
+      background: #fffdf8;
+      color: #15395f;
+      box-shadow: 0 10px 28px rgba(27,67,111,.13);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .moment-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 34px rgba(27,67,111,.2);
+    }
+
+    .moment-photo {
+      height: 255px;
+      overflow: hidden;
+      background: #edf5ff;
+    }
+
+    .moment-photo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center;
+      transition: transform .65s ease;
+    }
+
+    .moment-card:hover .moment-photo img {
+      transform: scale(1.055);
+    }
+
+    .moment-copy {
+      padding: 1rem 1.1rem 1.3rem;
+      text-align: center;
+    }
+
+    .moment-number {
+      color: #b47b24;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+    }
+
+    .moment-copy h3 {
+      margin: .35rem 0 .5rem;
+      color: #12365b;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.65rem;
+    }
+
+    .moment-copy p {
+      margin: 0;
+      color: #526b83;
+      line-height: 1.65;
+      font-size: .95rem;
+    }
+
+    .image-credit {
+      width: min(1120px, 100%);
+      margin: 2rem auto 0;
+      text-align: center;
+      color: #244b72;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.35rem;
+      font-style: italic;
+    }
+
+    /* =====================================
+       RESPONSIVE DESIGN
+    ====================================== */
+
+    @media (max-width: 900px) {
+      .moments-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .welcome-frame {
+        padding: 30px 12px;
+      }
+
+      .welcome-eyebrow {
+        letter-spacing: 2px;
+      }
+
+      .welcome-title {
+        letter-spacing: 3px;
+      }
+
+      .welcome-date {
+        padding: 12px 15px;
+      }
+
+      .moments-section {
+        padding: 4rem .9rem;
+      }
+
+      .moments-grid {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+
+      .moment-photo {
+        height: auto;
+        aspect-ratio: 1.46 / 1;
+      }
+
+      .event-image {
+        height: 210px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .moment-photo img,
+      .event-image img,
+      .moment-card,
+      .welcome-open-button {
+        transition: none;
+      }
+
+      .invitation-page.is-visible {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==========================================
+       STEP 1: WELCOME SCREEN
+  =========================================== -->
+
+  <section class="welcome-screen" id="welcomeScreen">
+
+    <div class="welcome-frame">
+
+      <p class="welcome-eyebrow">
+        Together with our families
+      </p>
+
+      <h1 class="welcome-names">
+        Vinay <span>&amp;</span> Ranjita
+      </h1>
+
+      <div class="welcome-divider">
+        <span></span>
+        <i data-lucide="flower-2"></i>
+        <span></span>
+      </div>
+<div class="welcome-couple-photo">
+    <img
+        src="images/welcome-couple.jpg"
+        alt="Vinay and Ranjita"
+    >
+</div>
+      <p class="welcome-title">
+        Wedding Invitation
+      </p>
+
+      <p class="welcome-date">
+        19 &amp; 20 December 2026
+      </p>
+
+      <p class="welcome-location">
+        <i data-lucide="map-pin"></i>
+        Hirekerur, Karnataka
+      </p>
+
+      <button
+        type="button"
+        class="welcome-open-button"
+        id="enterInvitation">
+        Open Invitation
+        <i data-lucide="sparkles"></i>
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ==========================================
+       STEP 2: COMPLETE WEDDING WEBSITE
+  =========================================== -->
+
+  <div class="invitation-page" id="invitationPage">
+
+    <!-- FALLING FLOWER PETALS -->
+
+    <div
+      class="petal-container"
+      id="petalContainer"
+      aria-hidden="true">
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+      <nav class="navbar" aria-label="Main navigation">
+
+        <a
+          href="#home"
+          class="brand-logo"
+          aria-label="Vinay and Ranjita home">
+
+          <span>V<span class="brand-ampersand">&amp;</span>R</span>
+          <span class="brand-decoration"></span>
+
+        </a>
+
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#events">Events</a>
+          <a href="#moments">Gallery</a>
+          <a href="#venue">Venue</a>
+          <a href="#travel">Travel</a>
+        </div>
+
+        <button
+          class="music-button"
+          id="musicToggle"
+          type="button"
+          aria-label="Play wedding music">
+
+          <i data-lucide="music" class="icon"></i>
+          <span class="music-button-text">Play Music</span>
+
+        </button>
+
+        <button
+          class="mobile-menu-button"
+          id="mobileMenuButton"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false">
+
+          <i data-lucide="menu"></i>
+
+        </button>
+
+      </nav>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#moments">Gallery</a>
+        <a href="#venue">Venue</a>
+        <a href="#travel">Travel</a>
+      </div>
+
+    </header>
+
+
+    <!-- MAIN WEDDING WEBSITE -->
+
+    <main>
+
+      <!-- HERO SECTION -->
+
+      <section class="hero-section" id="home">
+
+        <div class="hero-image">
+          <img
+            src="images/couple.jpg"
+            alt="Vinay and Ranjita wedding couple"
+            fetchpriority="high"
+            decoding="async">
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+          <p class="hero-family">
+            Together with their families
+          </p>
+
+          <p class="hero-invitation-text">
+            You are cordially invited to celebrate the wedding of
+          </p>
+
+          <h1 class="hero-names">
+            <span>Vinay</span>
+            <span class="hero-and">&amp;</span>
+            <span>Ranjita</span>
+          </h1>
+
+          <div class="ornament-divider">
+            <span></span>
+            <i data-lucide="flower-2"></i>
+            <span></span>
+          </div>
+
+          <p class="hero-date">20 December 2026</p>
+
+          <p class="hero-tagline">
+            A beautiful beginning to forever
+          </p>
+
+          <a href="#events" class="invitation-button">
+            Explore Celebrations
+            <i data-lucide="sparkles"></i>
+          </a>
+
+        </div>
+
+        <div class="hero-bottom-decoration"></div>
+
+      </section>
+
+
+      <!-- WEDDING CELEBRATIONS -->
+
+      <section
+        class="celebrations-section floral-light-section"
+        id="events">
+
+        <div class="section-heading">
+
+          <div class="heading-ornament"></div>
+
+          <h2>Our Wedding Celebrations</h2>
+
+          <div class="heading-ornament"></div>
+
+          <p>Save the dates</p>
+
+        </div>
+
+        <div class="events-grid">
+
+          <!-- RECEPTION -->
+
+          <article class="event-card">
+
+            <div class="event-image">
+              <img
+                src="images/wedding-moments/baraat.jpg"
+                alt="Indian wedding reception celebration"
+                loading="lazy">
+            </div>
+
+            <div class="event-icon">
+              <i data-lucide="glass-water"></i>
+            </div>
+
+            <div class="event-details">
+
+              <h3>Reception &amp; Aarathakshate</h3>
+
+              <p class="event-date">19 December 2026</p>
+
+              <p class="event-time">7:30 PM onwards</p>
+
+              <div class="small-gold-divider"></div>
+
+              <p class="event-description">
+                Join us for an evening of celebration, joy and blessings.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- WEDDING CEREMONY -->
+
+          <article class="event-card">
+
+            <div class="event-image">
+              <img
+                src="images/wedding-moments/varmala.jpg"
+                alt="Indian bride and groom in traditional wedding attire"
+                loading="lazy">
+            </div>
+
+            <div class="event-icon">
+              <i data-lucide="gem"></i>
+            </div>
+
+            <div class="event-details">
+
+              <h3>Wedding Ceremony</h3>
+
+              <p class="event-date">20 December 2026</p>
+
+              <p class="event-time">9:45 AM – 10:30 AM</p>
+
+              <p class="event-highlight">✦ Makara Lagna ✦</p>
+
+              <div class="small-gold-divider"></div>
+
+              <p class="event-description">
+                Witness the sacred union of two hearts and families.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <!-- ABHIJIT LAGNA -->
+
+          <article class="event-card">
+
+            <div class="event-image">
+              <img
+                src="images/wedding-moments/wedding-rituals.jpg"
+                alt="Traditional Indian wedding ceremony"
+                loading="lazy">
+            </div>
+
+            <div class="event-icon">
+              <i data-lucide="sun"></i>
+            </div>
+
+            <div class="event-details">
+
+              <h3>Abhijit Lagna</h3>
+
+              <p class="event-date">20 December 2026</p>
+
+              <p class="event-time">12:00 PM – 12:19 PM</p>
+
+              <p class="event-highlight">Auspicious Muhurtha</p>
+
+              <div class="small-gold-divider"></div>
+
+              <p class="event-description">
+                Followed by Bhojana.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <div class="calendar-wrapper">
+
+          <button
+            class="calendar-button"
+            id="calendarBtn"
+            type="button">
+
+            <i data-lucide="calendar-plus"></i>
+            Add Wedding to Calendar
+
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- COUPLE MESSAGE -->
+
+      <section class="couple-message-section">
+
+        <div class="couple-message-content">
+
+          <p class="section-eyebrow">
+            With the blessings of our families
+          </p>
+
+          <h2>A Promise of Forever</h2>
+
+          <div class="ornament-divider">
+            <span></span>
+            <i data-lucide="heart"></i>
+            <span></span>
+          </div>
+
+          <p class="couple-message">
+            Two hearts, two families and one beautiful journey.
+            With the love and blessings of our families, we invite
+            you to be a part of our special celebration.
+          </p>
+
+          <p class="couple-message-signature">
+            Vinay &amp; Ranjita
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- COUNTDOWN -->
+
+      <section class="countdown-section floral-light-section">
+
+        <div class="section-heading">
+
+          <div class="heading-ornament"></div>
+
+          <h2>Counting Down to Forever</h2>
+
+          <div class="heading-ornament"></div>
+
+          <p>Our special day is approaching</p>
+
+        </div>
+
+        <div class="countdown-container">
+
+          <div class="countdown-item">
+            <span id="days">00</span>
+            <p>Days</p>
+          </div>
+
+          <div class="countdown-item">
+            <span id="hours">00</span>
+            <p>Hours</p>
+          </div>
+
+          <div class="countdown-item">
+            <span id="minutes">00</span>
+            <p>Minutes</p>
+          </div>
+
+          <div class="countdown-item">
+            <span id="seconds">00</span>
+            <p>Seconds</p>
+          </div>
+
+        </div>
+
+        <p class="countdown-message" id="countdownMessage">
+          Counting down to our beautiful beginning
+        </p>
+
+      </section>
+
+
+      <!-- WEDDING MOMENTS GALLERY -->
+
+      <section
+        class="moments-section floral-dark-section"
+        id="moments">
+
+        <div class="section-heading dark-heading">
+
+          <div class="heading-ornament"></div>
+
+          <h2>Our Wedding Moments</h2>
+
+          <div class="heading-ornament"></div>
+
+          <p>A journey of love, tradition and togetherness</p>
+
+        </div>
+
+        <div class="moments-grid">
+
+          <article class="moment-card">
+
+            <div class="moment-photo">
+              <img
+                src="images/wedding-moments/baraat.jpg"
+                alt="Wedding procession"
+                loading="lazy">
+            </div>
+
+            <div class="moment-copy">
+              <span class="moment-number">01</span>
+              <h3>The Wedding Procession</h3>
+              <p>
+                Music, dancing and joyful celebrations as the wedding festivities begin.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="moment-card">
+
+            <div class="moment-photo">
+              <img
+                src="images/wedding-moments/varmala.jpg"
+                alt="Exchange of garlands"
+                loading="lazy">
+            </div>
+
+            <div class="moment-copy">
+              <span class="moment-number">02</span>
+              <h3>Exchange of Garlands</h3>
+              <p>
+                A lovely tradition symbolising acceptance, respect and togetherness.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="moment-card">
+
+            <div class="moment-photo">
+              <img
+                src="images/wedding-moments/wedding-rituals.jpg"
+                alt="Sacred wedding rituals"
+                loading="lazy">
+            </div>
+
+            <div class="moment-copy">
+              <span class="moment-number">03</span>
+              <h3>Sacred Wedding Rituals</h3>
+              <p>
+                Traditional ceremonies and sacred vows that unite two hearts and families.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="moment-card">
+
+            <div class="moment-photo">
+              <img
+                src="images/wedding-moments/family-blessings.jpg"
+                alt="Family blessings"
+                loading="lazy">
+            </div>
+
+            <div class="moment-copy">
+              <span class="moment-number">04</span>
+              <h3>Blessings from Families</h3>
+              <p>
+                Receiving love, good wishes and blessings for a beautiful life together.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="moment-card">
+
+            <div class="moment-photo">
+              <img
+                src="images/wedding-moments/reception.jpg"
+                alt="Wedding reception"
+                loading="lazy">
+            </div>
+
+            <div class="moment-copy">
+              <span class="moment-number">05</span>
+              <h3>Wedding Reception</h3>
+              <p>
+                An evening filled with happiness, celebration and warm wishes.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="moment-card">
+
+            <div class="moment-photo">
+              <img
+                src="images/wedding-moments/new-beginning.jpg"
+                alt="Newlywed couple"
+                loading="lazy">
+            </div>
+
+            <div class="moment-copy">
+              <span class="moment-number">06</span>
+              <h3>A New Beginning</h3>
+              <p>
+                Two hearts beginning a wonderful journey together.
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="image-credit">
+          Together, we celebrate love and new beginnings...
+        </p>
+
+      </section>
+
+
+
+<!-- WEDDING VENUE -->
+
+<section class="venue-section floral-light-section" id="venue">
+
+  <div class="section-heading">
+    <div class="heading-ornament"></div>
+    <h2>Wedding Venue</h2>
+    <div class="heading-ornament"></div>
+  </div>
+
+  <div class="venue-layout">
+
+    <div class="venue-details">
+
+      <h3>Taralabalu Samskrutika Kendra</h3>
+
+      <div class="venue-address-row">
+        <i data-lucide="map-pin"></i>
+        <p id="venueAddress">
+          Taralabalu Samskrutika Kendra<br>
+          Hirekerur, Karnataka, India.
+        </p>
+      </div>
+
+      <div class="venue-actions">
+
+        <button
+          class="venue-button secondary"
+          id="copyAddress"
+          type="button">
+          <i data-lucide="copy"></i>
+          Copy Address
+        </button>
+
+        <a
+          class="venue-button primary"
+          href="https://www.google.com/maps/dir/?api=1&destination=14.45323,75.3873021"
+          target="_blank"
+          rel="noopener noreferrer">
+          <i data-lucide="map"></i>
+          Get Directions
+        </a>
+
+      </div>
+
+      <p
+        class="copy-message"
+        id="copyMessage"
+        aria-live="polite">
+      </p>
+
+    </div>
+
+    <div class="venue-map">
+
+      <iframe
+        title="Taralabalu Samskrutika Kendra Wedding Venue"
+        src="https://www.google.com/maps?q=14.45323,75.3873021&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT DETAILS SECTION -->
+
+<section class="contact-section floral-light-section" id="contacts">
+
+  <div class="section-heading">
+
+    <div class="heading-ornament"></div>
+
+    <h2>Contact Details</h2>
+
+    <div class="heading-ornament"></div>
+
+  </div>
+
+  <p class="contact-subtitle">
+    For any assistance or wedding-related information,
+    please feel free to contact our families.
+  </p>
+
+  <div class="contact-layout">
+
+    <!-- BOY'S SIDE -->
+
+    <div class="family-contact-card">
+
+      <div class="family-icon">🤵</div>
+
+      <h3>Vinay's Side</h3>
+
+      <p class="family-label">Groom's Family</p>
+
+      <div class="family-divider"></div>
+
+      <div class="family-phone">
+
+        <i data-lucide="phone"></i>
+
+        <a href="tel:+9194828 44983">
+          +91 94828 44983-(Vinay)
+        </a>
+
+      </div>
+
+      <div class="family-phone">
+
+        <i data-lucide="phone"></i>
+
+        <a href="tel:+9176760 43193">
+          +91 76760 43193-(Ragavendra)
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- GIRL'S SIDE -->
+
+    <div class="family-contact-card">
+
+      <div class="family-icon">👰</div>
+
+      <h3>Ranjith's Side</h3>
+
+      <p class="family-label">Bride's Family</p>
+
+      <div class="family-divider"></div>
+
+      <div class="family-phone">
+
+        <i data-lucide="phone"></i>
+
+        <a href="tel:+91733 803 5671">
+          +91 733 803 5671-(Ragu)
+        </a>
+
+      </div>
+
+      <div class="family-phone">
+
+        <i data-lucide="phone"></i>
+
+        <a href="tel:+91821 757 7740">
+          +91 821 757 7740-(Deepak)
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+     
+
+<!-- TRAVEL INFORMATION -->
+
+<section
+  class="travel-section floral-dark-section"
+  id="travel">
+
+  <div class="section-heading dark-heading">
+
+    <div class="heading-ornament"></div>
+
+    <h2>Travel Information</h2>
+
+    <div class="heading-ornament"></div>
+
+    <p>Plan your journey</p>
+
+  </div>
+
+  <div class="travel-grid">
+
+    <!-- BY BUS -->
+
+    <article class="travel-item">
+
+      <div class="travel-icon">
+        <i data-lucide="bus-front"></i>
+      </div>
+
+      <div>
+
+        <h3>By Bus</h3>
+
+        <p><b>Bus routes to Hirekerur from:</b></p>
+
+        <ul class="travel-route-list">
+          <li>Shivamogga</li>
+          <li>Ranebennur</li>
+          <li>Haveri</li>
+          <li>Byadgi</li>
+          <li>Davanagere</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <!-- BY TRAIN -->
+
+    <article class="travel-item">
+
+      <div class="travel-icon">
+        <i data-lucide="train-front"></i>
+      </div>
+
+      <div>
+
+        <h3>By Train</h3>
+
+        <p><b>Nearby railway stations:</b></p>
+
+        <ul class="travel-route-list">
+          <li><strong>Ranebennur Railway Station</strong></li>
+          <li>(By Bus – Via Ranebennur & Hirekerur)</li>
+
+          <li><strong>Shivamogga Town Railway Station</strong></li>
+          <li>(By Bus – Via Shivamogga, Shikaripura & Hirekerur)</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- FINAL INVITATION -->
+
+      <section class="final-section floral-light-section">
+
+        <div class="final-content">
+
+          <p class="section-eyebrow">
+            Your presence is our greatest gift
+          </p>
+
+          <h2>We Await Your Presence</h2>
+
+          <div class="ornament-divider">
+            <span></span>
+            <i data-lucide="heart"></i>
+            <span></span>
+          </div>
+
+          <p class="final-message">
+            Your blessings and presence will make our
+            special day even more memorable.
+          </p>
+
+          <p class="final-names">
+            Vinay &amp; Ranjita
+          </p>
+
+          <p class="final-date">
+            20 · DECEMBER · 2026
+          </p>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+      <p class="footer-left">
+        Together Forever
+        <span>•</span>
+        20 December 2026
+      </p>
+
+      <p class="footer-right">
+        Made with love for our special celebration
+        <span class="footer-heart">♥</span>
+      </p>
+
+    </footer>
+
+
+    <!-- WEDDING MUSIC -->
+
+    <audio id="weddingMusic" loop preload="none">
+      <source src="audio/wedding-music.mp3" type="audio/mpeg">
+      Your browser does not support audio playback.
+    </audio>
+
+  </div>
+
+</body>
+</html>
